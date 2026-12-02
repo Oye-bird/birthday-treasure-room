@@ -841,7 +841,7 @@ const roomPuzzles = {
   },
   gifts: {
     title: "礼物排排队",
-    instructions: "从左到右依次点选六件礼物。星星在最左边，蝴蝶结在最右边。彩旗紧挨着铃铛的左边，月亮紧挨着爱心的左边，铃铛在爱心左边。",
+    instructions: "从左到右依次点选六件礼物。星星在最左边，耳环在最右边。小狗紧挨着小鸟的左边，小猫紧挨着相片的左边，小鸟在相片左边。",
     create: createGiftOrder,
   },
   lights: {
@@ -967,8 +967,8 @@ function createSudoku() {
 }
 
 function createGiftOrder() {
-  const order = ["星星", "彩旗", "铃铛", "月亮", "爱心", "蝴蝶结"];
-  const choices = ["月亮", "蝴蝶结", "星星", "爱心", "彩旗", "铃铛"];
+  const order = ["星星", "小狗", "小鸟", "小猫", "相片", "耳环"];
+  const choices = ["小猫", "耳环", "星星", "相片", "小狗", "小鸟"];
   const picked = [];
   const board = document.createElement("div");
   board.className = "gift-board";
